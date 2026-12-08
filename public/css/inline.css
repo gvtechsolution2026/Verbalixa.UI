@@ -1,0 +1,46 @@
+/* styles moved out of inline style attributes (specificity raised to match inline priority) */
+html body .is-2.is-2.is-2.is-2{font-family: inherit; font-weight: 700; color: #04010e; text-decoration: none; white-space: nowrap; line-height: 24px; font-size: 20px;}
+html body .is-3.is-3.is-3.is-3{font-family: inherit; font-weight: 700; color: #04010e; text-decoration: none; white-space: nowrap; line-height: 24px; font-size: 22px;}
+html body .is-4.is-4.is-4.is-4{color: var(--colors--content-static-primary--light);}
+html body .is-5.is-5.is-5.is-5{display: none;}
+html body .is-6.is-6.is-6.is-6{display: inline-block; height: 100%;}
+html body .is-7.is-7.is-7.is-7{width: 100%; height: auto; object-fit: contain;}
+html body .is-8.is-8.is-8.is-8{color: var(--cworker-icon-color);}
+html body .is-9.is-9.is-9.is-9{fill: none;}
+html body .is-10.is-10.is-10.is-10{left: 30.8%; top: 30%;}
+html body .is-11.is-11.is-11.is-11{left: 50%; top: 21.5%;}
+html body .is-12.is-12.is-12.is-12{left: 35.5%; top: 64%;}
+html body .is-13.is-13.is-13.is-13{left: 66.8%; top: 37.5%;}
+html body .is-14.is-14.is-14.is-14{left: 92%; top: 27.5%;}
+html body .is-15.is-15.is-15.is-15{left: 81%; top: 47%;}
+html body .is-16.is-16.is-16.is-16{left: 89%; top: 67%;}
+html body .is-17.is-17.is-17.is-17{left: 13.2%; top: 30%;}
+html body .is-18.is-18.is-18.is-18{left: 51%; top: 44%;}
+html body .is-19.is-19.is-19.is-19{animation-duration: 97.7188s;}
+html body .is-37.is-37.is-37.is-37{background: #f0f1f4;}
+html body .is-38.is-38.is-38.is-38{color: var(--colors--content-static-inverted--light) !important;}
+html body .is-39.is-39.is-39.is-39{color: var(--);}
+html body .is-40.is-40.is-40.is-40{color: var(--colors--content-static-primary--light) !important;}
+html body .is-41.is-41.is-41.is-41{color: var(--colors--content-link-default--light);}
+html body .is-42.is-42.is-42.is-42{background: #ffffff;}
+html body .is-43.is-43.is-43.is-43{color: var(--colors--content-static-secondary--light) !important;}
+html body .is-44.is-44.is-44.is-44{position: relative; padding-bottom: calc(66.4568345323741% + 41px); height: 0; width: 100%;}
+html body .is-45.is-45.is-45.is-45{position: absolute; top: 0; left: 0; width: 100%; height: 100%;}
+html body .is-46.is-46.is-46.is-46{background: #00441b; background: radial-gradient(ellipse at 78% 20%, rgba(210, 168, 107, .24), transparent 35%), linear-gradient(270deg, #102f2c 0%, #174b43 55%, #286257 100%); }
+html body .is-47.is-47.is-47.is-47{background: #006d2c; background: radial-gradient(ellipse at 78% 20%, rgba(210, 168, 107, .24), transparent 35%), linear-gradient(270deg, #102f2c 0%, #174b43 55%, #286257 100%);}
+html body .is-48.is-48.is-48.is-48{color: #0d853d; --v022c533c: 56; --v08391825: -0.03em; --v0839176f: 700; --v022c534e: 72; --v022c28da: 56; --v022c28ec: 72;}
+html body .is-49.is-49.is-49.is-49{--v362450cc: #c4c4c4; --a34e0396: 20; --a34dd934: 20; --a34e03a8: 20; --a34dd946: 20; --v5ca9ab4f: 91.99999999999999%; --v408ccbe6: #fa6002ff;}
+html body .is-50.is-50.is-50.is-50{--v362450cc: #c4c4c4; --a34e0396: 16; --a34dd934: 16; --a34e03a8: 16; --a34dd946: 16; --v5ca9ab4f: 90%; --v408ccbe6: #fa6002ff;}
+html body .is-51.is-51.is-51.is-51{--v362450cc: #c4c4c4; --a34e0396: 16; --a34dd934: 16; --a34e03a8: 16; --a34dd946: 16; --v5ca9ab4f: 100%; --v408ccbe6: #fa6002ff;}
+html body .is-52.is-52.is-52.is-52{background: #10302d;}
+html body .is-53.is-53.is-53.is-53{--v362450cc: #c4c4c4; --a34e0396: 12; --a34dd934: 12; --a34e03a8: 16; --a34dd946: 16; --v5ca9ab4f: 91.99999999999999%; --v408ccbe6: #ff9706;}
+html body .is-54.is-54.is-54.is-54{color: var(--colors--content-static-inverted--light);}
+html body .is-55.is-55.is-55.is-55{color:var(--colors--content-static-inverted--light) !important;}
+html body .is-56.is-56.is-56.is-56{color:var(--);}
+html body .is-57.is-57.is-57.is-57{color:var(--colors--content-static-primary--light) !important;}
+html body .is-58.is-58.is-58.is-58{color:var(--colors--content-link-default--light);}
+html body .is-59.is-59.is-59.is-59{color:var(--colors--content-static-secondary--light) !important;}
+html body .is-60.is-60.is-60.is-60{background: rgb(255, 255, 255);}
+html body .is-61.is-61.is-61.is-61{position: relative; padding-bottom: calc(66.66666666666666% + 41px); height: 0; width: 100%;}
+html body .is-picture.is-picture.is-picture.is-picture{display: inline-block; height: 100%;}
+html body .is-picture-img.is-picture-img.is-picture-img.is-picture-img{width: 100%; height: auto; object-fit: contain;}
